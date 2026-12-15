@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#FDF7FA"/>
+  <circle cx="200" cy="200" r="142" fill="#F9DCEB" opacity="0.6"/>
+  <!-- Draped Silk Scarf -->
+  <path d="M110 132 C145 96, 255 96, 290 132 C310 154, 296 245, 272 288 C252 276, 232 286, 214 270 L186 270 C168 286, 148 276, 128 288 C104 245, 90 154, 110 132 Z" fill="#F7C3DF" stroke="#9D174D" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M134 146 C165 124, 235 124, 266 146" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+  <!-- Chic Cat-Eye Sunglasses -->
+  <path d="M116 210 L182 216 C182 240, 166 254, 144 252 C124 250, 114 232, 116 210 Z" fill="#1D141A" stroke="#BE185D" stroke-width="3.5"/>
+  <path d="M284 210 L218 216 C218 240, 234 254, 256 252 C276 250, 286 232, 284 210 Z" fill="#1D141A" stroke="#BE185D" stroke-width="3.5"/>
+  <path d="M182 218 C192 212, 208 212, 218 218" stroke="#BE185D" stroke-width="4" stroke-linecap="round"/>
+  <line x1="128" y1="222" x2="146" y2="236" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.45"/>
+  <line x1="230" y1="222" x2="248" y2="236" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.45"/>
+</svg>

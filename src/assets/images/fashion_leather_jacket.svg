@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#FBF8FA"/>
+  <circle cx="200" cy="205" r="142" fill="#EFE4EA" opacity="0.65"/>
+  <!-- Cropped Faux-Leather Biker Jacket -->
+  <path d="M142 100 L172 92 L200 116 L228 92 L258 100 L312 132 L338 238 L302 248 L280 176 L272 288 L128 288 L120 176 L98 248 L62 238 L88 132 Z" fill="#292126" stroke="#181317" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Lapels -->
+  <polygon points="172,92 146,162 192,150" fill="#3D3138" stroke="#181317" stroke-width="3"/>
+  <polygon points="228,92 254,162 208,150" fill="#3D3138" stroke="#181317" stroke-width="3"/>
+  <!-- Diagonal Metallic Zipper & Snaps -->
+  <line x1="224" y1="126" x2="194" y2="262" stroke="#E2B86B" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="156" cy="144" r="4" fill="#E2B86B"/>
+  <circle cx="244" cy="144" r="4" fill="#E2B86B"/>
+  <!-- Waist Belt -->
+  <rect x="128" y="264" width="144" height="22" rx="4" fill="#1F181C" stroke="#181317" stroke-width="3"/>
+  <rect x="184" y="262" width="26" height="26" rx="4" fill="none" stroke="#E2B86B" stroke-width="4"/>
+</svg>

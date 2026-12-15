@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#FDF7FA"/>
+  <circle cx="200" cy="200" r="145" fill="#F9DCEB" opacity="0.55"/>
+  <!-- Cropped Zip Hoodie Illustration -->
+  <path d="M138 112 C138 82, 262 82, 262 112 L278 134 L322 214 L290 232 L266 178 L266 286 L134 286 L134 178 L110 232 L78 214 L122 134 Z" fill="#F4A8CD" stroke="#9D174D" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Hood Inner -->
+  <path d="M156 106 C168 132, 232 132, 244 106 C230 88, 170 88, 156 106 Z" fill="#BE185D" opacity="0.22" stroke="#9D174D" stroke-width="3.5"/>
+  <!-- Center Zipper -->
+  <line x1="200" y1="126" x2="200" y2="286" stroke="#9D174D" stroke-width="3.5" stroke-dasharray="6 4"/>
+  <rect x="194" y="140" width="12" height="18" rx="4" fill="#FFFFFF" stroke="#9D174D" stroke-width="2.5"/>
+  <!-- Ribbed Hem & Cuffs -->
+  <rect x="134" y="266" width="132" height="20" rx="4" fill="#EC8BBA" stroke="#9D174D" stroke-width="3.5"/>
+  <path d="M78 214 L110 232 L102 246 L70 228 Z" fill="#EC8BBA" stroke="#9D174D" stroke-width="3"/>
+  <path d="M322 214 L290 232 L298 246 L330 228 Z" fill="#EC8BBA" stroke="#9D174D" stroke-width="3"/>
+  <!-- Drawstrings -->
+  <line x1="184" y1="125" x2="180" y2="178" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <line x1="216" y1="125" x2="220" y2="178" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+</svg>
